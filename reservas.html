@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Reservas — Agenda de Salas</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/reservas.css">
+    <link rel="stylesheet" href="css/hamburger.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h2>Agenda de Salas</h2>
+        </div>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="navbar-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reservas.html" class="active">Minhas Reservas</a></li>
+            <li><a href="salas.html">Salas</a></li>
+            <li><a href="relatorios.html">Relatórios</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="login.html" class="btn-logout">Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Minhas Reservas</h1>
+        </div>
+
+        <div class="reservas-list">
+            <div class="reserva-card">
+                <div class="reserva-header">
+                    <h3>Sala A</h3>
+                    <span class="badge badge-confirmado">Confirmado</span>
+                </div>
+                <p><strong>Data:</strong> 30 de nov, 2025</p>
+                <p><strong>Horário:</strong> 14:00 - 15:00</p>
+                <p><strong>Assunto:</strong> Reunião com clientes</p>
+                <div class="reserva-actions">
+                    <a href="#" class="btn btn-small btn-warning">Editar</a>
+                    <a href="#" class="btn btn-small btn-danger">Cancelar</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/menu.js"></script>
+</body>
+</html>

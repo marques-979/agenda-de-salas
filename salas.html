@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salas — Agenda de Salas</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/salas.css">
+    <link rel="stylesheet" href="css/hamburger.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h2>Agenda de Salas</h2>
+        </div>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="navbar-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reservas.html">Minhas Reservas</a></li>
+            <li><a href="salas.html" class="active">Salas</a></li>
+            <li><a href="relatorios.html">Relatórios</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="login.html" class="btn-logout">Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Salas Disponíveis</h1>
+        </div>
+
+        <div class="salas-grid">
+            <div class="sala-card">
+                <div class="sala-header">
+                    <h3>Sala A</h3>
+                    <span class="badge badge-livre">Disponível</span>
+                </div>
+                <div class="sala-info">
+                    <p><strong>Capacidade:</strong> 10 pessoas</p>
+                    <p><strong>Equipamento:</strong> Projetor, TV, Whiteboard</p>
+                    <p><strong>Localização:</strong> Bloco 1 - Piso 2</p>
+                </div>
+                <div class="sala-actions">
+                    <a href="#" class="btn btn-primary">Reservar</a>
+                    <a href="#" class="btn btn-secondary">Detalhes</a>
+                </div>
+            </div>
+
+            <div class="sala-card">
+                <div class="sala-header">
+                    <h3>Sala B</h3>
+                    <span class="badge badge-ocupada">Ocupada</span>
+                </div>
+                <div class="sala-info">
+                    <p><strong>Capacidade:</strong> 20 pessoas</p>
+                    <p><strong>Equipamento:</strong> Projetor, Videoconferência, AC</p>
+                    <p><strong>Localização:</strong> Bloco 1 - Piso 3</p>
+                </div>
+                <div class="sala-actions">
+                    <a href="#" class="btn btn-primary">Reservar</a>
+                    <a href="#" class="btn btn-secondary">Detalhes</a>
+                </div>
+            </div>
+
+            <div class="sala-card">
+                <div class="sala-header">
+                    <h3>Sala C</h3>
+                    <span class="badge badge-livre">Disponível</span>
+                </div>
+                <div class="sala-info">
+                    <p><strong>Capacidade:</strong> 6 pessoas</p>
+                    <p><strong>Equipamento:</strong> TV, Whiteboard</p>
+                    <p><strong>Localização:</strong> Bloco 2 - Piso 1</p>
+                </div>
+                <div class="sala-actions">
+                    <a href="#" class="btn btn-primary">Reservar</a>
+                    <a href="#" class="btn btn-secondary">Detalhes</a>
+                </div>
+            </div>
+
+            <div class="sala-card">
+                <div class="sala-header">
+                    <h3>Auditório</h3>
+                    <span class="badge badge-livre">Disponível</span>
+                </div>
+                <div class="sala-info">
+                    <p><strong>Capacidade:</strong> 100 pessoas</p>
+                    <p><strong>Equipamento:</strong> Projetor 4K, Som Surround, Palco</p>
+                    <p><strong>Localização:</strong> Bloco 3 - Piso G</p>
+                </div>
+                <div class="sala-actions">
+                    <a href="#" class="btn btn-primary">Reservar</a>
+                    <a href="#" class="btn btn-secondary">Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/menu.js"></script>
+</body>
+</html>

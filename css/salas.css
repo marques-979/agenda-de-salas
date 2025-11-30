@@ -1,0 +1,6 @@
+.salas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.sala-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;transition:all .3s}
+.sala-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.sala-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.sala-info p{margin:8px 0;font-size:.9rem}
+.sala-actions{display:flex;gap:8px;margin-top:12px}

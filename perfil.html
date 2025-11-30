@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil — Agenda de Salas</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/perfil.css">
+    <link rel="stylesheet" href="css/hamburger.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h2>Agenda de Salas</h2>
+        </div>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="navbar-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reservas.html">Minhas Reservas</a></li>
+            <li><a href="salas.html">Salas</a></li>
+            <li><a href="relatorios.html">Relatórios</a></li>
+            <li><a href="perfil.html" class="active">Perfil</a></li>
+            <li><a href="login.html" class="btn-logout">Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Meu Perfil</h1>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-avatar">JD</div>
+                    <div class="profile-info">
+                        <h2>Francisco Eduardo</h2>
+                        <p>Francisco@empresa.com</p>
+                        <span class="badge badge-confirmado">Administrador</span>
+                    </div>
+                </div>
+
+                <div class="profile-section">
+                    <h3>Informações Pessoais</h3>
+                    <p><strong>Nome completo:</strong> Francisco Eduardo</p>
+                    <p><strong>E-mail:</strong> francisco@empresa.com</p>
+                    <p><strong>Departamento:</strong> TI</p>
+                    <p><strong>Telefone:</strong> +55 11 98765-4321</p>
+                </div>
+
+                <div class="profile-section">
+                    <h3>Configurações</h3>
+                    <p>✓ Receber notificações por e-mail</p>
+                    <p>✓ Lembretes de reservas</p>
+                    <p>Perfil público: Desativado</p>
+                </div>
+
+                <div class="profile-actions">
+                    <a href="#" class="btn btn-primary">Editar Perfil</a>
+                    <a href="#" class="btn btn-secondary">Alterar Senha</a>
+                    <a href="login.html" class="btn btn-danger">Sair da Conta</a>
+                </div>
+            </div>
+
+            <div class="profile-stats">
+                <h3>Minha Atividade</h3>
+                <div class="activity-item">
+                    <p><strong>Reservas este mês:</strong> 12</p>
+                </div>
+                <div class="activity-item">
+                    <p><strong>Última reserva:</strong> 25 de nov, 2025</p>
+                </div>
+                <div class="activity-item">
+                    <p><strong>Taxa de cancelamento:</strong> 2%</p>
+                </div>
+                <div class="activity-item">
+                    <p><strong>Membro desde:</strong> 01 de jan, 2024</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios — Agenda de Salas</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/relatorios.css">
+    <link rel="stylesheet" href="css/hamburger.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h2>Agenda de Salas</h2>
+        </div>
+        <button class="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="navbar-menu">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="reservas.html">Minhas Reservas</a></li>
+            <li><a href="salas.html">Salas</a></li>
+            <li><a href="relatorios.html" class="active">Relatórios</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="login.html" class="btn-logout">Sair</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Relatórios</h1>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total de Reservas</h3>
+                <p class="stat-number">24</p>
+                <p class="stat-meta">Este mês</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Taxa de Ocupação</h3>
+                <p class="stat-number">78%</p>
+                <p class="stat-meta">Média geral</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Sala Mais Usada</h3>
+                <p class="stat-number">Sala B</p>
+                <p class="stat-meta">15 reservas</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Usuários Ativos</h3>
+                <p class="stat-number">45</p>
+                <p class="stat-meta">No sistema</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 30px;">Uso por Sala</h2>
+        <div class="relatorio-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sala</th>
+                        <th>Reservas</th>
+                        <th>Horas Utilizadas</th>
+                        <th>Taxa de Ocupação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sala A</td>
+                        <td>8</td>
+                        <td>12h</td>
+                        <td>75%</td>
+                    </tr>
+                    <tr>
+                        <td>Sala B</td>
+                        <td>15</td>
+                        <td>22h</td>
+                        <td>92%</td>
+                    </tr>
+                    <tr>
+                        <td>Sala C</td>
+                        <td>5</td>
+                        <td>8h</td>
+                        <td>53%</td>
+                    </tr>
+                    <tr>
+                        <td>Auditório</td>
+                        <td>3</td>
+                        <td>9h</td>
+                        <td>19%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 style="margin-top: 30px;">Picos de Utilização</h2>
+        <div class="chart-placeholder">
+            <p>Horários com maior demanda:</p>
+            <ul>
+                <li>09:00 - 10:00: 12 reservas</li>
+                <li>14:00 - 15:00: 10 reservas</li>
+                <li>10:00 - 11:00: 8 reservas</li>
+            </ul>
+        </div>
+    </div>
+    <script src="js/menu.js"></script>
+</body>
+</html>

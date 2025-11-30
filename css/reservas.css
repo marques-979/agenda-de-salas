@@ -1,0 +1,7 @@
+.reservas-list{display:flex;flex-direction:column;gap:16px}
+.reserva-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;transition:all .3s}
+.reserva-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.reserva-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.reserva-header h3{margin:0;font-size:1.1rem}
+.reserva-actions{display:flex;gap:8px;margin-top:14px}
+.reserva-actions a{display:inline-block}

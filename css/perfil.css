@@ -1,0 +1,11 @@
+.profile-container{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.profile-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:30px}
+.profile-header{display:flex;gap:20px;align-items:start;margin-bottom:30px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.profile-avatar{width:60px;height:60px;background:linear-gradient(135deg,var(--accent),#8b5cf6);color:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.profile-info h2{margin:0 0 4px 0}
+.profile-info p{margin:0;color:var(--muted)}
+.profile-section{margin-bottom:30px}
+.profile-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.profile-stats{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+
+@media (max-width:768px){.profile-container{grid-template-columns:1fr}}
